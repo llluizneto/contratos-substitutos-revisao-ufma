@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Indicadores públicos dos contratos de professores substitutos e visitantes da UFMA: prazos, situações, vínculos e unidades acadêmicas." />
+  <title>SACOPS | Painel público de contratos · UFMA</title>
+  <link rel="stylesheet" href="./styles.css?v=20261111-sacops" />
+  <link rel="stylesheet" href="./dashboard.css?v=20261111-painel" />
+</head>
+<body class="public-dashboard-body">
+  <main class="public-dashboard">
+    <header class="ds-public-header">
+      <a class="ds-university" href="https://portalpadrao.ufma.br/" target="_blank" rel="noopener"><img id="public-logo" class="ufma-logo" width="72" height="88" alt="Brasão oficial da Universidade Federal do Maranhão" referrerpolicy="no-referrer" /><span><strong>Universidade Federal do Maranhão</strong><small>PROGEP / COSAP · SACOPS</small></span></a>
+      <div class="ds-public-actions"><button class="secondary-button" id="refresh-panel">Atualizar indicadores</button><button class="secondary-button" id="export-panel" disabled>Baixar dados CSV</button><a class="secondary-button" href="./">Área da equipe</a></div>
+    </header>
+    <div id="panel-status" class="ds-loading" role="status">Carregando indicadores consolidados...</div>
+    <div id="public-dashboard-content"></div>
+    <footer class="ds-public-footer">SACOPS · Sistema de Acompanhamento de Contratos de Professores Substitutos<br>Universidade Federal do Maranhão · Professores substitutos e visitantes</footer>
+  </main>
+  <script src="./src/dashboard.js?v=20261111-painel"></script>
+  <script type="module" src="./src/public-panel.js?v=20261111-painel"></script>
+</body>
+</html>

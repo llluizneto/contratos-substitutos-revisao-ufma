@@ -1,0 +1,14 @@
+.env
+.env.local
+.env.*.local
+server.err
+server.log
+*.log
+*.xlsx
+*.xlsm
+query.iqy
+TELA *.png
+*.csv
+*.xls
+.env.*
+!.env.example
